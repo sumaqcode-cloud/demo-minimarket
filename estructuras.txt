@@ -1,0 +1,25 @@
+04-tienda-minimarket/
+│
+├── index.html                  # Estructura de la landing (header, hero, catálogo, etc.)
+│
+├── config/
+│   └── site-config.js          # Datos editables: negocio, horarios, productos, promos
+│
+├── assets/
+│   ├── logo/
+│   │   └── favicon.svg         # Icono del sitio
+│   └── og-image.png            # Vista previa para redes sociales
+│
+├── css/
+│   ├── style.css               # Sistema de diseño, componentes y estilos base
+│   └── responsive.css          # Adaptación a tablets y móviles
+│
+├── js/
+│   ├── product-art.js          # Ilustraciones SVG de productos e iconos
+│   ├── cart.js                 # Carrito con localStorage y pedido por WhatsApp
+│   ├── main.js                 # Header, menú, horario, enlaces y animaciones
+│   ├── catalog.js              # Categorías, filtros, productos, promos y testimonios
+│   └── contact.js              # Formulario de contacto → WhatsApp
+│
+├── estructuras.txt             # Este archivo
+└── README.md                   # Documentación y guía de personalización
