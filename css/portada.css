@@ -1,0 +1,112 @@
+/* Portada: la bodega primero, ofertas como volante de la semana */
+:root {
+    --flyer-red: #d62a24;
+    --flyer-red-dark: #a81d18;
+    --flyer-yellow: #ffd21f;
+    --font-flyer: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
+}
+
+.hero {
+    position: relative;
+    padding: 0;
+    min-height: min(calc(100svh - 72px), 780px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: #2a1d12;
+    overflow: hidden;
+}
+
+.hero-bg { position: absolute; inset: 0; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+
+/* Stickers de precio tipo volante */
+.sticker {
+    position: absolute;
+    z-index: 2;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    text-align: center;
+    text-decoration: none;
+    color: var(--flyer-red);
+    background: var(--flyer-yellow);
+    clip-path: polygon(50% 0%, 59% 9%, 71% 4%, 75% 16%, 88% 15%, 86% 28%, 98% 33%, 91% 44%, 100% 54%, 89% 61%, 93% 74%, 80% 76%, 78% 89%, 66% 86%, 58% 98%, 49% 90%, 38% 98%, 32% 86%, 19% 89%, 18% 76%, 6% 73%, 11% 61%, 0% 52%, 9% 43%, 3% 32%, 14% 27%, 13% 14%, 26% 15%, 30% 3%, 41% 9%);
+    transition: transform .25s ease;
+}
+.sticker:hover { transform: scale(1.04) rotate(-2deg); }
+.sticker span { font-family: var(--font-body); font-weight: 700; font-size: .78rem; color: #3a2a00; }
+.sticker b { font-family: var(--font-flyer); font-weight: 400; line-height: .95; letter-spacing: -.01em; }
+.sticker sup { font-size: .5em; vertical-align: top; position: relative; top: .25em; }
+.sticker small { font-family: var(--font-body); font-weight: 600; font-size: .8rem; line-height: 1.25; color: #3a2a00; }
+
+.sticker-1 { width: 230px; height: 230px; right: 8%; top: 9%; transform: rotate(8deg); }
+.sticker-1 b { font-size: 4rem; }
+.sticker-2 { width: 160px; height: 160px; right: 26%; top: 36%; transform: rotate(-10deg); background: #fff; }
+.sticker-2 b { font-size: 2.6rem; }
+.sticker-1:hover { transform: rotate(6deg) scale(1.04); }
+.sticker-2:hover { transform: rotate(-12deg) scale(1.04); }
+
+/* Franja roja del volante */
+.hero-flyer {
+    position: relative;
+    z-index: 1;
+    background: var(--flyer-red);
+    color: #fff;
+    clip-path: polygon(0 34px, 100% 0, 100% 100%, 0 100%);
+    padding: 58px 0 40px;
+}
+.hero-flyer-inner {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 44px;
+    align-items: end;
+}
+.hero h1 {
+    margin: 0;
+    font-family: var(--font-flyer);
+    font-weight: 400;
+    font-size: clamp(2.6rem, 5vw, 4.4rem);
+    line-height: .98;
+    letter-spacing: 0;
+    color: #fff;
+}
+.hero-side { display: grid; gap: 12px; justify-items: start; }
+.hero-lead { margin: 0; color: #ffe3df; font-size: 1.02rem; max-width: 44ch; }
+.hero-lead strong { color: var(--flyer-yellow); font-weight: 700; }
+.hero-actions { margin-top: 6px; }
+.hero .status-pill { background: rgba(0, 0, 0, .18); border-color: rgba(255, 255, 255, .25); color: #fff; }
+.hero .status-pill.is-closed { background: rgba(0, 0, 0, .18); border-color: rgba(255, 255, 255, .25); color: var(--flyer-yellow); }
+
+.btn-flyer { background: var(--flyer-yellow); color: #2a1d00; border: 2px solid var(--flyer-yellow); }
+.btn-flyer:hover { background: #fff; border-color: #fff; }
+.btn-flyer-line { background: transparent; color: #fff; border: 2px solid rgba(255, 255, 255, .7); }
+.btn-flyer-line:hover { background: #fff; color: var(--flyer-red); }
+
+@media (max-width: 960px) {
+    .hero-flyer-inner { grid-template-columns: 1fr; gap: 18px; }
+    .sticker-1 { width: 190px; height: 190px; right: 5%; }
+    .sticker-1 b { font-size: 3.2rem; }
+    .sticker-2 { right: auto; left: 6%; top: 18%; }
+}
+
+@media (max-width: 760px) {
+    .hero { min-height: 0; display: block; background: var(--flyer-red); }
+    .hero-bg { position: relative; display: block; height: 58svh; min-height: 360px; max-height: 520px; }
+    .sticker-1 { width: 150px; height: 150px; top: 18px; right: 12px; }
+    .sticker-1 span { font-size: .62rem; }
+    .sticker-1 b { font-size: 2.5rem; }
+    .sticker-1 small { font-size: .64rem; }
+    .sticker-2 { width: 112px; height: 112px; left: 12px; top: calc(clamp(360px, 58svh, 520px) - 150px); }
+    .sticker-2 b { font-size: 1.8rem; }
+    .sticker-2 small { font-size: .64rem; }
+    .hero-flyer { margin-top: -34px; padding: 52px 0 36px; }
+    .hero h1 { font-size: clamp(2.3rem, 11vw, 3rem); }
+    .hero-actions { width: 100%; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .hero-actions .btn { flex: none; width: 100%; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sticker { transition: none; }
+}
