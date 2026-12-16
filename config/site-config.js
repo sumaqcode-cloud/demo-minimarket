@@ -69,11 +69,11 @@ window.siteConfig = {
     footerText: 'Productos de calidad, frescura garantizada y atención cercana en cada compra. Pide por WhatsApp y recibe en casa.',
 
     categories: [
-        { id: 'abarrotes', name: 'Abarrotes', icon: 'bag', color: '#f5a524', tint: '#fdf3e0' },
-        { id: 'bebidas', name: 'Bebidas', icon: 'bottle', color: '#2b6cb0', tint: '#e8f1fa' },
-        { id: 'lacteos', name: 'Lácteos', icon: 'milk', color: '#3b82c4', tint: '#eaf2fb' },
-        { id: 'limpieza', name: 'Limpieza', icon: 'spray', color: '#2c7a7b', tint: '#e6f4f4' },
-        { id: 'snacks', name: 'Snacks', icon: 'cookie', color: '#c05621', tint: '#fdf0e6' }
+        { id: 'abarrotes', photo: 'assets/img/categorias/abarrotes.webp', name: 'Abarrotes', icon: 'bag', color: '#f5a524', tint: '#fdf3e0' },
+        { id: 'bebidas', photo: 'assets/img/categorias/bebidas.webp', name: 'Bebidas', icon: 'bottle', color: '#2b6cb0', tint: '#e8f1fa' },
+        { id: 'lacteos', photo: 'assets/img/categorias/lacteos.webp', name: 'Lácteos', icon: 'milk', color: '#3b82c4', tint: '#eaf2fb' },
+        { id: 'limpieza', photo: 'assets/img/categorias/limpieza.webp', name: 'Limpieza', icon: 'spray', color: '#2c7a7b', tint: '#e6f4f4' },
+        { id: 'snacks', photo: 'assets/img/categorias/snacks.webp', name: 'Snacks', icon: 'cookie', color: '#c05621', tint: '#fdf0e6' }
     ],
 
     products: [

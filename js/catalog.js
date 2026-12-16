@@ -81,7 +81,7 @@ function renderCategories() {
     container.innerHTML = (catalogConfig.categories || []).map(function (cat) {
         var total = productsIn(cat.id).length;
         return '<a class="cat-card" href="#productos" data-cat="' + cat.id + '" style="--cat-bg:' + (cat.tint || '#eef7f1') + ';--cat-fg:' + (cat.color || '#1b5e3f') + '">' +
-            '<span class="cat-icon">' + icon(cat.icon, 24) + '</span>' +
+            (cat.photo ? '<span class="cat-photo"><img src="' + esc(cat.photo) + '" alt="" loading="lazy" width="480" height="360"><span class="cat-icon">' + icon(cat.icon, 22) + '</span></span>' : '<span class="cat-icon">' + icon(cat.icon, 24) + '</span>') +
             '<span class="cat-name">' + esc(cat.name) + '</span>' +
             '<span class="cat-count">' + total + ' producto' + (total === 1 ? '' : 's') + '</span>' +
             '<span class="cat-arrow">' + icon('arrow', 16) + '</span>' +

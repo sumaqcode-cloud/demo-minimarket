@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>document.documentElement.classList.add('js');</script>
     <title>Minimarket Frescura | Abarrotes, bebidas y delivery en Arequipa</title>
+    <link rel="preload" as="image" href="assets/img/portada.webp">
     <meta name="description" content="Minimarket Frescura: abarrotes, bebidas, lácteos y limpieza de tu barrio. Pide por WhatsApp y recibe en 25 a 40 minutos en Arequipa. Pago con Yape, Plin o efectivo.">
     <meta name="theme-color" content="#12452f">
     <meta name="author" content="Sumaq Code Studio">
@@ -160,7 +161,8 @@
                 </div>
 
                 <div class="hero-media reveal">
-                    <div class="hero-card">
+                    <div class="hero-card has-photo">
+                        <div class="hero-photo"><img src="assets/img/portada.webp" alt="Pasillo de un minimarket con productos ordenados" width="960" height="960" fetchpriority="high"></div>
                         <div class="hero-art-grid" id="hero-art" aria-hidden="true"></div>
                         <div class="float-card float-delivery">
                             <span class="icon-bubble">
@@ -316,59 +318,8 @@
         <section class="section about-section" id="nosotros">
             <div class="container about-grid">
                 <div class="about-media reveal">
-                    <div class="about-card">
-                        <svg viewBox="0 0 440 360" role="img" aria-label="Fachada del Minimarket Frescura">
-                            <defs>
-                                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0" stop-color="#eaf6ee"/>
-                                    <stop offset="1" stop-color="#fdf6e7"/>
-                                </linearGradient>
-                                <clipPath id="awningClip"><path d="M78 96h284l-14 46H92z"/></clipPath>
-                            </defs>
-                            <rect width="440" height="360" rx="24" fill="url(#skyGrad)"/>
-                            <circle cx="366" cy="58" r="26" fill="#f5a524" opacity=".28"/>
-                            <rect x="64" y="86" width="312" height="220" rx="14" fill="#ffffff"/>
-                            <rect x="64" y="86" width="312" height="220" rx="14" fill="none" stroke="#dfe9e2"/>
-                            <rect x="92" y="64" width="256" height="40" rx="10" fill="#12452f"/>
-                            <text x="220" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#eaf6ee" letter-spacing="2">FRESCURA</text>
-                            <g clip-path="url(#awningClip)">
-                                <rect x="78" y="96" width="284" height="46" fill="#1b5e3f"/>
-                                <rect x="78" y="96" width="34" height="46" fill="#f5a524"/>
-                                <rect x="146" y="96" width="34" height="46" fill="#f5a524"/>
-                                <rect x="214" y="96" width="34" height="46" fill="#f5a524"/>
-                                <rect x="282" y="96" width="34" height="46" fill="#f5a524"/>
-                            </g>
-                            <path d="M92 142h256l-6 10H98z" fill="#0f3d2a"/>
-                            <rect x="96" y="170" width="170" height="106" rx="8" fill="#e8f3ec" stroke="#cfe2d6"/>
-                            <rect x="112" y="196" width="138" height="4" rx="2" fill="#cfe2d6"/>
-                            <rect x="112" y="240" width="138" height="4" rx="2" fill="#cfe2d6"/>
-                            <g>
-                                <rect x="118" y="176" width="12" height="20" rx="3" fill="#f5a524"/>
-                                <rect x="134" y="172" width="10" height="24" rx="3" fill="#2b6cb0"/>
-                                <rect x="148" y="178" width="14" height="18" rx="3" fill="#2d7a52"/>
-                                <rect x="166" y="174" width="10" height="22" rx="3" fill="#c53030"/>
-                                <rect x="180" y="179" width="13" height="17" rx="3" fill="#d69e2e"/>
-                                <rect x="198" y="173" width="11" height="23" rx="3" fill="#2c7a7b"/>
-                                <rect x="214" y="177" width="14" height="19" rx="3" fill="#d53f8c"/>
-                                <rect x="232" y="174" width="10" height="22" rx="3" fill="#3b82c4"/>
-                                <rect x="118" y="220" width="14" height="20" rx="3" fill="#2d7a52"/>
-                                <rect x="136" y="216" width="10" height="24" rx="3" fill="#c53030"/>
-                                <rect x="150" y="221" width="13" height="19" rx="3" fill="#f5a524"/>
-                                <rect x="167" y="218" width="11" height="22" rx="3" fill="#2b6cb0"/>
-                                <rect x="182" y="222" width="14" height="18" rx="3" fill="#d53f8c"/>
-                                <rect x="200" y="217" width="10" height="23" rx="3" fill="#b7791f"/>
-                                <rect x="214" y="220" width="13" height="20" rx="3" fill="#2c7a7b"/>
-                                <rect x="231" y="218" width="11" height="22" rx="3" fill="#3b82c4"/>
-                            </g>
-                            <rect x="286" y="176" width="66" height="130" rx="6" fill="#e8f3ec" stroke="#cfe2d6"/>
-                            <rect x="298" y="190" width="42" height="46" rx="4" fill="#ffffff" stroke="#cfe2d6"/>
-                            <circle cx="336" cy="246" r="3.5" fill="#1b5e3f"/>
-                            <rect x="52" y="306" width="336" height="10" rx="5" fill="#dfe9e2"/>
-                            <path d="M60 300c-6 0-10 4-10 10h20c0-6-4-10-10-10Z" fill="#2d7a52"/>
-                            <rect x="52" y="292" width="16" height="12" rx="3" fill="#b7791f"/>
-                            <path d="M380 300c-6 0-10 4-10 10h20c0-6-4-10-10-10Z" fill="#2d7a52"/>
-                            <rect x="372" y="292" width="16" height="12" rx="3" fill="#b7791f"/>
-                        </svg>
+                    <div class="about-card has-photo">
+                        <img src="assets/img/tienda.webp" alt="Fachada de una bodega de barrio con frutas en la entrada" width="880" height="720" loading="lazy">
                     </div>
                     <div class="about-stat">
                         <strong>5+</strong>
@@ -609,7 +560,7 @@
         <div class="footer-bottom">
             <div class="container footer-bottom-inner">
                 <p>&copy; <span id="current-year"></span> <span data-config="businessName">Minimarket Frescura</span>. Demo ficticia sin fines comerciales.</p>
-                <p class="dev-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20minimarket%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p>
+                <p class="dev-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20minimarket%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a> · <a href="creditos.html">Créditos fotográficos</a></p>
             </div>
         </div>
     </footer>

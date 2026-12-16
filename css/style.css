@@ -2029,3 +2029,17 @@ button { font: inherit; }
         transform: none;
     }
 }
+
+/* ---------- Fotos reales (16/12/2026) ---------- */
+.hero-card.has-photo .hero-art-grid { display: none; }
+.hero-photo { aspect-ratio: 1; border-radius: 22px; overflow: hidden; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cat-photo { position: relative; display: block; margin: -22px -22px 26px; aspect-ratio: 4 / 3; border-radius: 20px 20px 0 0; overflow: hidden; }
+.cat-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .45s var(--ease); }
+.cat-card:hover .cat-photo img { transform: scale(1.06); }
+.cat-photo .cat-icon { position: absolute; left: 16px; bottom: 0; transform: translateY(50%); margin: 0; width: 44px; height: 44px; border-radius: 14px; border: 3px solid #fff; box-shadow: 0 6px 16px -6px rgba(16, 61, 42, .35); z-index: 1; }
+.cat-card:has(.cat-photo) { overflow: visible; }
+.cat-photo { overflow: visible; }
+.cat-photo img { border-radius: 20px 20px 0 0; }
+.about-card.has-photo { padding: 0; overflow: hidden; min-height: 0; }
+.about-card.has-photo img { width: 100%; height: 100%; aspect-ratio: 11 / 9; object-fit: cover; display: block; }
